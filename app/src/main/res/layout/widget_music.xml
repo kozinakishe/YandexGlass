@@ -1,0 +1,121 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/glass_bg"
+    android:padding="11dp">
+
+    <ImageView
+        android:id="@+id/aurora"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="1dp"
+        android:background="@drawable/glass_bg"
+        android:clipToOutline="true"
+        android:scaleType="fitXY"
+        android:contentDescription="" />
+
+    <ImageView
+        android:id="@+id/cover"
+        android:layout_width="66dp"
+        android:layout_height="66dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:background="@drawable/art_placeholder"
+        android:clipToOutline="true"
+        android:contentDescription="Обложка трека"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/source"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/cover"
+        android:layout_alignTop="@id/cover"
+        android:layout_marginStart="10dp"
+        android:text="●  YANDEX MUSIC"
+        android:textColor="#C8D5F2FF"
+        android:textSize="8sp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.10" />
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/cover"
+        android:layout_below="@id/source"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="5dp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:text="Сейчас ничего не играет"
+        android:textColor="#FFFFFFFF"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:fontFamily="sans-serif" />
+
+    <TextView
+        android:id="@+id/artist"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/cover"
+        android:layout_below="@id/title"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="2dp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:text="Открой Яндекс Музыку"
+        android:textColor="#C9D4E9"
+        android:textSize="10sp" />
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@id/cover"
+        android:layout_marginTop="9dp"
+        android:background="#38FFFFFF" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/previous"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:background="@drawable/control_bg"
+            android:src="@android:drawable/ic_media_previous"
+            android:tint="#EAF4FFFF"
+            android:contentDescription="Предыдущий трек" />
+
+        <Space android:layout_width="8dp" android:layout_height="1dp" />
+
+        <ImageButton
+            android:id="@+id/play"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1.25"
+            android:background="@drawable/control_bg"
+            android:src="@drawable/ic_play"
+            android:scaleType="center"
+            android:contentDescription="Воспроизвести" />
+
+        <Space android:layout_width="8dp" android:layout_height="1dp" />
+
+        <ImageButton
+            android:id="@+id/next"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:background="@drawable/control_bg"
+            android:src="@android:drawable/ic_media_next"
+            android:tint="#EAF4FFFF"
+            android:contentDescription="Следующий трек" />
+    </LinearLayout>
+</RelativeLayout>
